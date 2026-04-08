@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: #f7f7f5;
+  color: #2d2d2d;
+}
+
+/* Layout */
+.container {
+  max-width: 700px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+/* Title */
+h1 {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.form input {
+  flex: 2;
+}
+
+.form select,
+.form input[type="date"] {
+  flex: 1;
+}
+
+input,
+select {
+  padding: 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+}
+
+/* Button */
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2d2d2d;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #444;
+}
+
+/* Task List */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Task Card */
+.task-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: 0.2s;
+}
+
+.task-card:hover {
+  background: #fafafa;
+}
+
+/* Completed task */
+.completed {
+  opacity: 0.6;
+}
+
+/* Priority tags */
+.tag {
+  display: inline-block;
+  padding: 3px 8px;
+  font-size: 12px;
+  border-radius: 6px;
+  margin-top: 5px;
+  width: fit-content;
+}
+
+.high {
+  background: #ffe5e5;
+  color: #d33;
+}
+
+.medium {
+  background: #fff4e5;
+  color: #e67e22;
+}
+
+.low {
+  background: #e5ffe5;
+  color: #2ecc71;
+}
+
+/* Buttons row */
+.actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  font-size: 12px;
+  padding: 6px 10px;
+}
